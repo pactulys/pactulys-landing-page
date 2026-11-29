@@ -12,7 +12,7 @@ There is no build, package manager, linter or test suite. Open `index.html` in a
 
 ## Deployment
 
-GitHub Pages publishes the root of `main` to https://pactulys.icg-reborns.com (the domain comes from `CNAME`), using the legacy Jekyll build. Pushing to `main` is what ships a change, so a local commit is not live until pushed.
+GitHub Pages publishes the root of `main` to https://pactulys.com (the domain comes from `CNAME`), using the legacy Jekyll build. Pushing to `main` is what ships a change, so a local commit is not live until pushed.
 
 Every committed file not excluded by Jekyll is publicly reachable: `/README.md` returns 200 on the live site. Keep this in mind for internal notes, including this file and `tasks/`.
 
