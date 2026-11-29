@@ -36,7 +36,7 @@ The site is bilingual, and French and English have equal standing. Each language
 - **Theme choice:** an inline script in `<head>` applies the `pactulys-theme` value from `localStorage` before first paint. The toggle at the bottom of `<body>` writes the same key.
 - **Animations:** hidden initial states are scoped to the `.js` class on `<html>` and to `prefers-reduced-motion`, so content stays visible without JS or with reduced motion. New animated elements should follow the same pattern. The hero story is CSS-animated inline SVG; a script pauses it through `.is-paused` when it is off-screen or the visitor pauses it.
 - **Waitlist links:** each language has its own Tally form, linked rather than embedded, in two places per home page: `https://tally.so/r/jadW1a` in `index.html` and `https://tally.so/r/ArKvke` in `en/index.html`.
-- **Contact address:** `giovidoh@gmail.com` appears in all four HTML pages and the README. It is meant to be replaced once a Pactulys domain address exists.
+- **Contact address:** `contact@pactulys.com` appears in all four HTML pages and the README.
 
 ## Copy and legal constraints
 

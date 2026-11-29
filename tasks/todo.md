@@ -4,7 +4,6 @@
 
 ## To Do
 - [ ] Review the anonymous publisher listing before collecting more sign-ups or launching the paid product
-- [ ] Replace giovidoh@gmail.com once a Pactulys domain address exists
 
 ## Done
 - [x] Create CLAUDE.md
@@ -14,5 +13,6 @@
 - [x] Add the English version of all pages, checked in the browser on a local server
 - [x] Correct README.md
 - [x] Link the English Tally form from en/index.html
+- [x] Replace the contact address with contact@pactulys.com
 
 ## Blocked
